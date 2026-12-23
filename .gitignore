@@ -1,0 +1,13 @@
+# Database file made by create_db.py (each computer makes its own copy)
+instance/
+*.db
+
+# Python cache files
+__pycache__/
+
+# Private keys and passwords
+config_secrets.py
+
+# Local environment and editor settings
+.venv/
+.idea/
